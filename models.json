@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "updated": "2026-12-13",
+  "minAppVersion": "1.1.0",
+  "shortlist": [
+    {"id": "quick",  "label": "Quick",      "blurb": "Fast, very cheap everyday answers. Reads photos", "provider": "openai",    "model": "gpt-6-luna",          "good": ["chat", "vision"]},
+    {"id": "smart",  "label": "Smart",      "blurb": "Best all-rounder, reads photos and PDFs",          "provider": "anthropic", "model": "claude-sonnet-5-5",   "good": ["chat", "vision", "document"]},
+    {"id": "reader", "label": "Big reader", "blurb": "Long PDFs and many files at once",                 "provider": "gemini",    "model": "gemini-4-hydrogen",   "good": ["chat", "vision", "document"]},
+    {"id": "budget", "label": "Budget",     "blurb": "Cheapest for long chats",                          "provider": "deepseek",  "model": "deepseek-flash",      "good": ["chat", "vision"]},
+    {"id": "artist", "label": "Artist",     "blurb": "Creates pictures",                                 "provider": "openai",    "model": "gpt-image-2.5-flare", "good": ["image"]}
+  ],
+  "auto": {
+    "chat":     ["openai:gpt-6-luna", "anthropic:claude-sonnet-5-5", "gemini:gemini-4-hydrogen", "deepseek:deepseek-flash", "openrouter:openrouter/auto"],
+    "vision":   ["openai:gpt-6-luna", "anthropic:claude-sonnet-5-5", "gemini:gemini-4-hydrogen", "deepseek:deepseek-flash", "openrouter:openrouter/auto"],
+    "document": ["gemini:gemini-4-hydrogen", "anthropic:claude-sonnet-5-5", "openai:gpt-6-luna", "deepseek:deepseek-flash", "openrouter:openrouter/auto"],
+    "image":    ["openai:gpt-image-2.5-flare", "gemini:gemini-3.1-flash-lite-image"]
+  },
+  "imageWords": ["draw", "drawing", "sketch", "paint", "painting", "picture of", "image of", "photo of", "poster", "logo", "illustration", "illustrate", "wallpaper", "cartoon", "make an image", "create an image", "generate an image", "make a picture", "tasveer", "tasvir", "banao", "bana do", "تصویر", "بناؤ", "بنا دو"],
+  "imageModels": ["openai:gpt-image-*", "openai:dall-e*", "gemini:*-image*"]
+}
