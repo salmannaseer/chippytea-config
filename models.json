@@ -1,20 +1,22 @@
 {
   "schema": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "minAppVersion": "1.1.0",
   "shortlist": [
-    {"id": "quick",  "label": "Quick",      "blurb": "Fast, very cheap everyday answers. Reads photos", "provider": "openai",    "model": "gpt-6-luna",          "good": ["chat", "vision"]},
-    {"id": "smart",  "label": "Smart",      "blurb": "Best all-rounder, reads photos and PDFs",          "provider": "anthropic", "model": "claude-sonnet-5-5",   "good": ["chat", "vision", "document"]},
-    {"id": "reader", "label": "Big reader", "blurb": "Long PDFs and many files at once",                 "provider": "gemini",    "model": "gemini-4-hydrogen",   "good": ["chat", "vision", "document"]},
-    {"id": "budget", "label": "Budget",     "blurb": "Cheapest for long chats",                          "provider": "deepseek",  "model": "deepseek-flash",      "good": ["chat", "vision"]},
+    {"id": "quick",  "label": "Quick",      "blurb": "Fast, very cheap everyday answers. Reads photos", "provider": "openai",    "model": "gpt-6-luna",          "good": ["chat", "vision", "write"]},
+    {"id": "smart",  "label": "Smart",      "blurb": "Best all-rounder, reads photos and PDFs",          "provider": "anthropic", "model": "claude-sonnet-5-5",   "good": ["chat", "vision", "document", "write"]},
+    {"id": "reader", "label": "Big reader", "blurb": "Long PDFs and many files at once",                 "provider": "gemini",    "model": "gemini-4-hydrogen",   "good": ["chat", "vision", "document", "write"]},
+    {"id": "budget", "label": "Budget",     "blurb": "Cheapest for long chats",                          "provider": "deepseek",  "model": "deepseek-flash",      "good": ["chat", "vision", "write"]},
     {"id": "artist", "label": "Artist",     "blurb": "Creates pictures",                                 "provider": "openai",    "model": "gpt-image-2.5-flare", "good": ["image"]}
   ],
   "auto": {
     "chat":     ["openai:gpt-6-luna", "anthropic:claude-sonnet-5-5", "gemini:gemini-4-hydrogen", "deepseek:deepseek-flash", "openrouter:openrouter/auto"],
     "vision":   ["openai:gpt-6-luna", "anthropic:claude-sonnet-5-5", "gemini:gemini-4-hydrogen", "deepseek:deepseek-flash", "openrouter:openrouter/auto"],
     "document": ["gemini:gemini-4-hydrogen", "anthropic:claude-sonnet-5-5", "openai:gpt-6-luna", "deepseek:deepseek-flash", "openrouter:openrouter/auto"],
-    "image":    ["openai:gpt-image-2.5-flare", "gemini:gemini-3.1-flash-lite-image"]
+    "image":    ["openai:gpt-image-2.5-flare", "gemini:gemini-3.1-flash-lite-image"],
+    "write":    ["anthropic:claude-sonnet-5-5", "openai:gpt-6-luna", "gemini:gemini-4-hydrogen", "deepseek:deepseek-flash", "openrouter:openrouter/auto"]
   },
   "imageWords": ["draw", "drawing", "sketch", "paint", "painting", "picture of", "image of", "photo of", "poster", "logo", "illustration", "illustrate", "wallpaper", "cartoon", "make an image", "create an image", "generate an image", "make a picture", "tasveer", "tasvir", "banao", "bana do", "تصویر", "بناؤ", "بنا دو", "redraw", "recreate", "convert this", "convert it", "convert the image", "convert the photo", "convert my photo", "turn this into", "turn it into", "turn this photo", "make it look", "edit this photo", "edit this image", "edit the photo", "edit the image", "remove the background", "change the background", "anime", "ghibli", "watercolor", "watercolour", "oil painting", "pixel art", "caricature"],
+  "fileWords": ["pdf file", "as a pdf", "as pdf", "in pdf", "into a pdf", "make a pdf", "create a pdf", "generate a pdf", "give me a pdf", "send me a pdf", "to pdf", "pdf format", "pdf version", "word file", "word document", "word doc", "word format", "as word", "in word", "docx", ".doc", "downloadable", "as a document", "as a file", "in a file", "file format", "export"],
   "imageModels": ["openai:gpt-image-*", "openai:dall-e*", "gemini:*-image*"]
 }
