@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "minAppVersion": "1.1.0",
   "shortlist": [
     {"id": "quick",  "label": "Quick",      "blurb": "Fast, very cheap everyday answers. Reads photos", "provider": "openai",    "model": "gpt-6-luna",          "good": ["chat", "vision"]},
@@ -15,6 +15,6 @@
     "document": ["gemini:gemini-4-hydrogen", "anthropic:claude-sonnet-5-5", "openai:gpt-6-luna", "deepseek:deepseek-flash", "openrouter:openrouter/auto"],
     "image":    ["openai:gpt-image-2.5-flare", "gemini:gemini-3.1-flash-lite-image"]
   },
-  "imageWords": ["draw", "drawing", "sketch", "paint", "painting", "picture of", "image of", "photo of", "poster", "logo", "illustration", "illustrate", "wallpaper", "cartoon", "make an image", "create an image", "generate an image", "make a picture", "tasveer", "tasvir", "banao", "bana do", "تصویر", "بناؤ", "بنا دو"],
+  "imageWords": ["draw", "drawing", "sketch", "paint", "painting", "picture of", "image of", "photo of", "poster", "logo", "illustration", "illustrate", "wallpaper", "cartoon", "make an image", "create an image", "generate an image", "make a picture", "tasveer", "tasvir", "banao", "bana do", "تصویر", "بناؤ", "بنا دو", "redraw", "recreate", "convert this", "convert it", "convert the image", "convert the photo", "convert my photo", "turn this into", "turn it into", "turn this photo", "make it look", "edit this photo", "edit this image", "edit the photo", "edit the image", "remove the background", "change the background", "anime", "ghibli", "watercolor", "watercolour", "oil painting", "pixel art", "caricature"],
   "imageModels": ["openai:gpt-image-*", "openai:dall-e*", "gemini:*-image*"]
 }
